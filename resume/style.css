@@ -1,0 +1,82 @@
+/* Design tokens. Units are points; page is US Letter (612 x 792). */
+@font-face{font-family:Lato;src:url(assets/fonts/lato-latin-400-normal.woff)}
+@font-face{font-family:Lato;font-style:italic;src:url(assets/fonts/lato-latin-400-italic.woff)}
+@font-face{font-family:Lato;font-weight:700;src:url(assets/fonts/lato-latin-700-normal.woff)}
+@font-face{font-family:Lato;font-weight:900;src:url(assets/fonts/lato-latin-900-normal.woff)}
+@font-face{font-family:Raleway;font-weight:700;src:url(assets/fonts/raleway-latin-700-normal.woff)}
+@font-face{font-family:Raleway;font-weight:900;src:url(assets/fonts/raleway-latin-900-normal.woff)}
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat-latin-400-normal.woff)}
+@page{size:612pt 792pt;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font:8pt/11pt Lato;color:#231f20}
+.page{position:relative;width:612pt;height:792pt;break-after:page}
+.page:last-child{break-after:auto}
+h1,h2,h3,.name,.co{font-family:Raleway;font-weight:900;text-transform:uppercase;font-variant-numeric:lining-nums}
+
+/* header */
+.band{position:absolute;left:0;top:0;width:612pt;height:158pt;background:#bfbfbf}
+.name,.tagline,.hcontact,.rule,.spine,.grid,.lside,.lbody{position:absolute}
+.name{left:85.5pt;top:69pt;font-size:20pt;line-height:24pt;letter-spacing:4pt;white-space:nowrap}
+.tagline{left:84.5pt;top:102pt;font:700 7pt/11pt Raleway;letter-spacing:.65pt;text-transform:uppercase;color:#fff}
+.hcontact{right:86.5pt;top:69pt;font-family:Montserrat;font-size:7.6pt;text-align:right}
+.rule{left:85.2pt;width:441pt;top:135.75pt;height:.5pt;background:#231f20}
+
+/* resume page */
+.spine{left:305.75pt;top:180pt;height:583pt;width:.5pt;background:#8f8d8e}
+.cv h2{font-size:11pt;line-height:14pt;letter-spacing:1.5pt;margin-bottom:11pt}
+.grid{left:55pt;top:187.5pt;width:503pt;display:table;table-layout:fixed;border-collapse:collapse}
+.row{display:table-row}
+.l,.r{display:table-cell;vertical-align:top}
+.l{width:267.5pt;padding:0 31pt 0 2pt;text-align:right}
+.r{width:235.5pt}
+.row:first-child>div{padding-bottom:19pt}
+.contact{position:relative}
+.icons{position:absolute;left:-21.4pt;top:25pt;width:10pt;height:66pt}
+.icons svg{display:block;width:10pt;height:66pt}
+.job{margin-bottom:11pt}
+.job:last-child{margin:0}
+.dates{text-transform:uppercase}
+.title{font-style:italic}
+p.spaced{margin-top:11pt}
+.skills{display:flex;align-items:flex-start;margin-bottom:29pt}
+.primary{width:138.5pt;flex:none}.secondary{width:105pt;flex:none}
+h3{font-size:8pt;line-height:11pt;letter-spacing:.2pt}
+.skills h3{margin-bottom:11pt}
+ul{list-style:none}
+.skills li{padding-left:6.5pt;text-indent:-6.5pt;padding-right:4pt}
+.skills li::before{content:"• "}
+.cv h2.edu-h{margin-bottom:19pt}
+.edu{margin-bottom:21pt}
+.e{display:flex}
+.e .d{width:59pt;font:700 8pt/11pt Lato}
+.e .w{border-left:.5pt solid #8f8d8e;padding:0 0 12pt 13pt;width:150pt}
+.e:last-child .w{padding-bottom:0}
+.edu .e .w h3{padding-right:20pt}
+.cv .refs{display:flex;margin-top:22pt}
+.ref{width:106.5pt;white-space:nowrap}
+.ref:first-child{width:106.5pt}
+.ref b{font-family:Lato}
+
+/* cover letter */
+.lside{left:85.5pt;top:210pt;width:135pt}
+.lbody{left:234.8pt;top:210pt;width:296pt}
+.letter h1,.letter h2{font-size:10pt;line-height:11pt;letter-spacing:1.5pt}
+.letter h1{width:320pt}
+.lside h2{margin-bottom:11pt}
+.lside .from{margin-top:33pt}
+.lbody h1{margin-bottom:22pt}
+.lbody p{margin-bottom:11pt}
+.lbody .close{margin-bottom:0}
+.sig{display:block;width:113.3pt;height:26.2pt;margin-top:8pt}
+.signer{font-weight:700}
+
+/* ATS version: single column, plain reading order */
+@page ats{size:612pt 792pt;margin:40pt 54pt}
+body.ats{page:ats;font-size:9.5pt;line-height:13pt}
+.ats h1{font-size:20pt;line-height:24pt}
+.ats .c{margin:2pt 0 4pt}
+.ats h2{font-size:11pt;line-height:14pt;border-bottom:.5pt solid #231f20;padding-bottom:2pt;margin:10pt 0 6pt}
+.ats h3{font:700 10pt/13pt Raleway;text-transform:none;letter-spacing:0;break-after:avoid}
+.ats li{padding-left:12pt;text-indent:-8pt}
+.ats li::before{content:"• "}
+.ats .job{margin-bottom:6pt}
