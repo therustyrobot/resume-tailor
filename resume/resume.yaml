@@ -1,0 +1,77 @@
+# Base resume. Jobs are tailored from this. Edit in the app (Base resume) or here.
+name: Aaron Harlow
+tagline: Interfaces - Experiences - Identities
+
+contact:
+  address: [5004 Brookside Drive, "Columbia, TN 38401"]
+  phone: 563.580.3929
+  email: aaron@harlw.com
+  website: harlw.com
+
+summary: >
+  Design leader with 19 years experience driving success and innovation in
+  information architecture, interaction design, and UI, & UX across multiple
+  product ecosystems. Excels in harmonizing design systems and elevating user
+  experiences at scale. Skilled in leading cross-disciplinary teams and defining
+  new paradigms for high-impact, responsive interfaces. Trusted partner to senior
+  stakeholders and an advocate for evidence-based design and continuous
+  improvement.
+
+experience:
+  - dates: 2022 - Present
+    company: Farm Bureau Insurance Tennessee
+    title: Manager of User Experiences
+    points:
+      - Led end-to-end strategy, design, and implementation for external marketing site, quoting tools, and web application interfaces
+      - Drove UX & UI design for our customer portal site—leading & executing design vision, interaction schemas, & unified user flows
+      - Collaborated with product teams to standardize taxonomies, navigation, and interaction patterns across disparate systems
+      - Advanced internal standards for accessibility, coherence, and responsive design, improving our services for millions of users
+      - Acted as product owner for high-value digital properties, guiding investment in user-centered solutions rooted in data
+      - Evangelized data-driven design decisions and mentored designers, fostering a culture of technical excellence and creative exploration
+      - Regularly conducted expert-level design critiques for team alignment and quality improvement
+  - dates: 2021 - 2022
+    company: Plan Left
+    points:
+      - Directed multi-year web, graphic, & brand design initiatives as well as initiated & implemented scalable interface systems
+  - dates: 2003 - 2019
+    company: Blackwood Media
+    points:
+      - Developed information systems as well as oversaw delivery from concepts & requirements, to design, and through launch for marketing, application, and SaaS platforms
+
+skills:
+  primary:
+    - Information Architecture Design & Taxonomy Adherence
+    - Interaction Design, UI Flows, and Systems Thinking
+    - Cross-Device, Responsive, and Parametric UX
+    - Design Leadership & Mentorship
+    - Data-Driven Experience Strategy
+    - Figma / Adobe Suite / Zeplin
+    - Identity Design
+    - Collaboration & Communication
+  secondary:
+    - Design System Planning
+    - Frontend development
+    - Adobe Premier, Acrobat
+    - Copy writing
+    - Experience & adaptability with most common web tools, software, and best practices
+    - Icon Illustration
+
+education:
+  - dates: 2001 - 2006
+    degree: Computer Information Systems
+    school: Emmaus Bible College
+  - dates: 2001 - 2006
+    degree: Bible Theology
+    school: Emmaus Bible College
+
+# Shown on the designed version only (left off the ATS version).
+# Set to [] to hide.
+references:
+  - name: Justin Phelan
+    title: Owner & Developer
+    phone: 615.714.8677
+    email: justin@onethingweb.com
+  - name: Nicole Oakes
+    title: Programmer & Frontend Developer
+    phone: 214.675.9121
+    email: nicole@lifeblue.com

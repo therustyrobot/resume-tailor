@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{{ doc_title }}</title>
+<meta name="author" content="{{ r.name }}"><style>{{ css }}</style></head><body class="ats">
+<h1>{{ r.name }}</h1>
+<p class="c">{{ r.contact.address|join(', ') }} | {{ r.contact.phone }} | {{ r.contact.email }} | {{ r.contact.website }}</p>
+<h2>Summary</h2><p>{{ r.summary }}</p>
+<h2>Experience</h2>
+{% for j in r.experience %}<div class="job"><h3>{% if j.title %}{{ j.title }}, {% endif %}{{ j.company }}</h3><div class="d">{{ j.dates }}</div>
+<ul>{% for pt in j.points %}<li>{{ pt }}</li>{% endfor %}</ul></div>{% endfor %}
+<h2>Skills</h2><p><b>Primary:</b> {{ r.skills.primary|join('; ') }}</p>
+<p><b>Secondary:</b> {{ r.skills.secondary|join('; ') }}</p>
+<h2>Education</h2>
+{% for e in r.education %}<p class="e"><b>{{ e.degree }}</b>, {{ e.school }}, {{ e.dates }}</p>{% endfor %}
+</body></html>

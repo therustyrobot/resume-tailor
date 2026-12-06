@@ -1,0 +1,65 @@
+{% macro header() %}
+<div class="band"></div>
+<div class="name">{{ r.name }}</div>
+<div class="tagline">{{ r.tagline }}</div>
+<div class="hcontact">{{ r.contact.phone }}<br>{{ r.contact.email }}<br>{{ r.contact.website }}</div>
+<div class="rule"></div>
+{% endmacro %}
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{{ doc_title }}</title>
+<meta name="author" content="{{ r.name }}"><style>{{ css }}</style></head><body>
+{% if letter %}
+<section class="page letter">
+{{ header() }}
+<div class="lside">
+  <h2>Date</h2><p>{{ letter.date }}</p>
+  <h2 class="from">From</h2>
+  <p>{{ r.name }}<br>{% for a in r.contact.address %}{{ a }}<br>{% endfor %}{{ r.contact.phone }}<br>{{ r.contact.email }}<br><b>{{ r.contact.website }}</b></p>
+</div>
+<div class="lbody">
+  <h1>{{ letter.subject }}</h1>
+  {% for p in letter.paragraphs %}<p>{{ p|em }}</p>{% endfor %}
+  <p class="close">{{ letter.closing }}</p>
+  <img class="sig" src="assets/signature.png" alt="Signature">
+  <p class="signer">{{ r.name }}</p>
+</div>
+</section>
+{% endif %}
+<section class="page cv">
+{{ header() }}
+<div class="spine"></div>
+<div class="grid">
+ <div class="row">
+  <div class="l"><h2>Summary</h2><p>{{ r.summary }}</p></div>
+  <div class="r contact"><h2>Contact</h2>
+   <div class="icons">{{ icons|safe }}</div>
+   <p>{% for a in r.contact.address %}{{ a }}<br>{% endfor %}<br>{{ r.contact.phone }}<br>{{ r.contact.email }}<br><b>{{ r.contact.website }}</b></p></div>
+ </div>
+ <div class="row">
+  <div class="l"><h2>Experience</h2>
+  {% for j in r.experience %}
+   <div class="job">
+    <div class="dates">{{ j.dates }}</div><div class="co">{{ j.company }}</div>
+    {% if j.title %}<div class="title">{{ j.title }}</div>{% endif %}
+    {% for pt in j.points %}<p class="{{ 'spaced' if j.points|length > 1 else '' }}">{{ pt }}</p>{% endfor %}
+   </div>
+  {% endfor %}
+  </div>
+  <div class="r"><h2>Skills</h2>
+   <div class="skills">
+   {% for key in ['primary','secondary'] %}
+    <div class="{{ key }}"><h3>{{ key }}<br>Proficiencies</h3>
+    <ul>{% for s in r.skills[key] %}<li>{{ s }}</li>{% endfor %}</ul></div>
+   {% endfor %}
+   </div>
+   <h2 class="edu-h">Education</h2>
+   <div class="edu">
+   {% for e in r.education %}<div class="e"><div class="d">{{ e.dates }}</div><div class="w"><h3>{{ e.degree }}</h3>{{ e.school }}</div></div>{% endfor %}
+   </div>
+   {% if r.references %}<h2>References</h2>
+   <div class="refs">{% for p in r.references %}<div class="ref"><b>{{ p.name }}</b><br><i>{{ p.title }}</i><br>{{ p.phone }}<br>{{ p.email }}</div>{% endfor %}</div>{% endif %}
+  </div>
+ </div>
+</div>
+</section>
+</body></html>
